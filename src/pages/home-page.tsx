@@ -28,7 +28,7 @@ export function HomePage() {
     <>
       <div className="mb-12 flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
         <div className="max-w-2xl">
-          <p className="mb-4 text-sm font-medium text-muted-foreground">公司设计 · 起始模板</p>
+          <p className="mb-4 text-sm font-medium text-muted-foreground">Ling · 起始模板</p>
           <h1 className="text-3xl leading-tight font-semibold tracking-tight text-balance sm:text-5xl">让想法变成可体验的界面。</h1>
           <p className="mt-5 max-w-xl text-base leading-7 text-muted-foreground">从用户任务出发，把业务流程、页面状态和交互反馈连起来。下面的虚构示例可以搜索、操作和切换状态。</p>
         </div>
