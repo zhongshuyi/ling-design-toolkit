@@ -1,0 +1,36 @@
+# Dependencies and generated builds
+node_modules/
+.pnpm-store/
+.taste-skill/
+dist/
+storybook-static/
+build/
+coverage/
+.vite/
+.next/
+*.tsbuildinfo
+
+# Local design references (repository root only)
+/reference/
+
+# Local credentials and environment
+.env
+.env.*
+!.env.example
+!.env.sample
+*.local
+
+# Tool caches and temporary outputs
+__pycache__/
+*.py[cod]
+.venv/
+.impeccable/
+.pytest_cache/
+playwright-report/
+test-results/
+*.log
+
+# Editor and OS state
+.idea/
+.DS_Store
+Thumbs.db

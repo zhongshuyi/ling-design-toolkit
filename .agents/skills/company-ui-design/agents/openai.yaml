@@ -1,0 +1,4 @@
+interface:
+  display_name: "公司界面与业务设计"
+  short_description: "将业务流程、界面设计和 Mock 原型串联，按项目技术规范完成验证与开发交接"
+  default_prompt: "使用 $company-ui-design，结合现有项目梳理业务流程、完成界面与 Mock 原型，并按实际技术方案验证和交接。"

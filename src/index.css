@@ -1,0 +1,49 @@
+@import "tailwindcss" source(none);
+@source "./";
+@source "../index.html";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+
+@theme inline {
+  --font-sans: "Geist Variable", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--muted);
+  --color-accent-foreground: var(--foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+}
+
+:root {
+  color-scheme: light;
+  --background: #ffffff;
+  --foreground: #20252c;
+  --primary: #263445;
+  --primary-foreground: #ffffff;
+  --secondary: #edf0f4;
+  --muted: #f2f4f7;
+  --muted-foreground: #596271;
+  --border: #e4e8ee;
+  --input: #cbd2dc;
+  --ring: #4e77d7;
+  --destructive: #b42318;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+}
